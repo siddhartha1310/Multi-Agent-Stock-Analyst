@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.python-version
+uv.lock
+
+# Secrets & Credentials
+credentials/
+.env
+
+# Project Documentation & Results
+docs/
+data/
+
+# AI Assistant Internal Config (Not part of the app)
+GEMINI.md
+SKILLS/
